@@ -1,0 +1,6 @@
+@VintageStore.API_HostAddress = http://localhost:5286
+
+GET {{VintageStore.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

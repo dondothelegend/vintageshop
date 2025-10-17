@@ -1,0 +1,436 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|solutionrelative:vintagestore.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\dtos\\createproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\dtos\\createproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|solutionrelative:vintagestore.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C152362-0868-450C-AE57-4AB4341B08C5}|VintageStore.Domain\\VintageStore.Domain.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C152362-0868-450C-AE57-4AB4341B08C5}|VintageStore.Domain\\VintageStore.Domain.csproj|solutionrelative:vintagestore.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|solutionrelative:vintagestore.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|solutionrelative:vintagestore.api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|solutionrelative:vintagestore.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.infrastructure\\migrations\\20251007191324_initialcreatewithusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|solutionrelative:vintagestore.infrastructure\\migrations\\20251007191324_initialcreatewithusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.infrastructure\\data\\vintagestoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|solutionrelative:vintagestore.infrastructure\\data\\vintagestoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.api\\vintagestore.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|solutionrelative:vintagestore.api\\vintagestore.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|solutionrelative:vintagestore.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|solutionrelative:vintagestore.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C152362-0868-450C-AE57-4AB4341B08C5}|VintageStore.Domain\\VintageStore.Domain.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C152362-0868-450C-AE57-4AB4341B08C5}|VintageStore.Domain\\VintageStore.Domain.csproj|solutionrelative:vintagestore.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|solutionrelative:vintagestore.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.api\\vintagestore.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{52A84A4F-201B-451B-BDA5-D643C75B5FBB}|VintageStore.API\\VintageStore.API.csproj|solutionrelative:vintagestore.api\\vintagestore.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.infrastructure\\vintagestore.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C1BD60F4-6ECF-4136-BDBC-1F1D490CB49C}|VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj|solutionrelative:vintagestore.infrastructure\\vintagestore.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|d:\\storage\\cpp_rub\\sad_off\\backup1\\vintagestore\\vintagestore.application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF2B4EF5-9413-4E0B-AA8C-A32D1637274A}|VintageStore.Application\\VintageStore.Application.csproj|solutionrelative:vintagestore.application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateProductRequest.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\CreateProductRequest.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\DTOs\\CreateProductRequest.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\CreateProductRequest.cs",
+              "RelativeToolTip": "VintageStore.Application\\DTOs\\CreateProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T21:11:39.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "VintageStore.Application\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T22:00:06.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Program.cs",
+              "RelativeDocumentMoniker": "VintageStore.API\\Program.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Program.cs",
+              "RelativeToolTip": "VintageStore.API\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:44:49.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "VintageStore.Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAqwE4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:38:54.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "VintageStore.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "VintageStore.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:36:09.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "VintageStore.Application\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:37:49.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "VintageStore.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "VintageStore.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAmwDoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:48:01.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Services\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\Services\\Auth\\AuthService.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Services\\Auth\\AuthService.cs",
+              "RelativeToolTip": "VintageStore.Application\\Services\\Auth\\AuthService.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T22:00:37.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "VintageStore.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "VintageStore.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T22:01:39.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "VintageStore.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "VintageStore.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T22:02:56.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "VintageStore.API\\Controllers\\TestController.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Controllers\\TestController.cs",
+              "RelativeToolTip": "VintageStore.API\\Controllers\\TestController.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAuwNUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T22:30:33.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VintageStore.API",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\VintageStore.API.csproj",
+              "RelativeDocumentMoniker": "VintageStore.API\\VintageStore.API.csproj",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\VintageStore.API.csproj",
+              "RelativeToolTip": "VintageStore.API\\VintageStore.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T04:54:39.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251007191324_InitialCreateWithUsers.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\Migrations\\20251007191324_InitialCreateWithUsers.cs",
+              "RelativeDocumentMoniker": "VintageStore.Infrastructure\\Migrations\\20251007191324_InitialCreateWithUsers.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\Migrations\\20251007191324_InitialCreateWithUsers.cs",
+              "RelativeToolTip": "VintageStore.Infrastructure\\Migrations\\20251007191324_InitialCreateWithUsers.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:14:02.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "VintageStore.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T21:59:49.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeToolTip": "VintageStore.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T21:59:31.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "VintageStore.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T21:59:17.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "VintageStore.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T21:59:03.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "VintageStore.Domain\\Entities\\User.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "VintageStore.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T21:58:11.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "VintageStore.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "VintageStore.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T20:59:03.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "VintageStore.API.csproj",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\VintageStore.API.csproj",
+              "RelativeDocumentMoniker": "VintageStore.API\\VintageStore.API.csproj",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\VintageStore.API.csproj",
+              "RelativeToolTip": "VintageStore.API\\VintageStore.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T20:45:48.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\appsettings.json",
+              "RelativeDocumentMoniker": "VintageStore.API\\appsettings.json",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.API\\appsettings.json",
+              "RelativeToolTip": "VintageStore.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T20:44:48.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "VintageStore.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "VintageStore.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAwEMAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:44:07.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "VintageStore.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj",
+              "RelativeToolTip": "VintageStore.Infrastructure\\VintageStore.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T20:43:37.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VintageStoreDbContext.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\Data\\VintageStoreDbContext.cs",
+              "RelativeDocumentMoniker": "VintageStore.Infrastructure\\Data\\VintageStoreDbContext.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Infrastructure\\Data\\VintageStoreDbContext.cs",
+              "RelativeToolTip": "VintageStore.Infrastructure\\Data\\VintageStoreDbContext.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:42:43.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "VintageStore.Application\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:38:40.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "VintageStore.Application\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\Storage\\cpp_rub\\Sad_off\\backup1\\VintageStore\\VintageStore.Application\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "VintageStore.Application\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:37:18.7Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
